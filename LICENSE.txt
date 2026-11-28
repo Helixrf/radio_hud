@@ -1,0 +1,177 @@
+HelixRF HUD Firmware - End User License Agreement (EULA)
+========================================================
+
+Version 1.0 - Effective 2026-11-28
+Copyright (c) Fazlay Rabby (S21RC), trading as HelixRF. All rights reserved.
+
+IMPORTANT - READ CAREFULLY. This End User License Agreement ("Agreement")
+is a legal agreement between you ("you" or "Licensee") and Fazlay Rabby,
+trading as HelixRF ("HelixRF", "we", "us"), for the HelixRF HUD firmware,
+distributed as a compiled binary image (.bin) together with any
+documentation and files provided with it (collectively, the "Software").
+
+By downloading, installing, flashing, or using the Software, you agree to be
+bound by this Agreement. If you do not agree, do not download, install,
+flash, or use the Software.
+
+
+1. LICENSE GRANT
+----------------
+Subject to your continued compliance with this Agreement, HelixRF grants you
+a personal, non-exclusive, non-transferable, non-sublicensable, revocable
+license to:
+
+  (a) download and install the Software, in the compiled binary form in
+      which HelixRF distributes it, onto compatible hardware that you own or
+      control; and
+
+  (b) use the Software for your own lawful amateur-radio and personal
+      purposes.
+
+This is a license, not a sale. You acquire no ownership interest in the
+Software. The Software is provided free of charge ("freeware"); certain
+features may require a paid or issued activation code as described in
+Section 4.
+
+
+2. RESTRICTIONS
+---------------
+Except to the extent this restriction is prohibited by applicable mandatory
+law, you shall NOT, and shall not permit any third party to:
+
+  (a) copy, reproduce, or redistribute the Software, or make it available on
+      any network, server, or other medium, except by directing others to
+      HelixRF's official distribution channel;
+
+  (b) sell, rent, lease, lend, sublicense, assign, or otherwise transfer the
+      Software or this license;
+
+  (c) reverse engineer, decompile, disassemble, or otherwise attempt to
+      derive the source code, structure, or algorithms of the Software;
+
+  (d) modify, adapt, translate, or create derivative works of the Software,
+      or combine or integrate it with other software, except as expressly
+      permitted herein;
+
+  (e) remove, alter, or obscure any copyright, trademark, licensing, or other
+      proprietary notices in or on the Software;
+
+  (f) circumvent, disable, or tamper with any licensing, activation,
+      authentication, security, or feature-gating mechanism in the Software,
+      or use the Software beyond the scope of any activation code issued to
+      you; or
+
+  (g) use the Software to develop a competing product, or for any unlawful
+      purpose.
+
+
+3. OPEN-SOURCE AND THIRD-PARTY COMPONENTS
+-----------------------------------------
+The Software includes third-party and open-source components that are
+licensed under their own terms (including the Apache License 2.0, the MIT
+License, BSD licenses, and the SIL Open Font License 1.1). Those terms
+govern your use of those components and, to the extent of any conflict with
+this Agreement, prevail with respect to those components only. A list of
+these components and the full text of their licenses is provided in the
+THIRD_PARTY_NOTICES.txt file accompanying each release, and is also viewable
+on the device (Info screen) and via the device web interface. Nothing in
+this Agreement limits any right you have under those licenses.
+
+
+4. ACTIVATION AND PREMIUM FEATURES
+----------------------------------
+The Software is offered on a "freemium" basis. Core features are available
+free of charge. Additional or premium features may require an activation
+code issued by HelixRF. Each activation code is cryptographically bound to a
+single device identifier and may be used only on that device. Trial periods,
+previews, or time-limited access may be offered at HelixRF's discretion and
+may be changed or withdrawn at any time. Attempting to use, share, forge, or
+reproduce an activation code other than as issued to you is a material breach
+of this Agreement.
+
+
+5. OWNERSHIP AND TRADEMARKS
+---------------------------
+The Software is owned by HelixRF and is protected by copyright and other
+intellectual-property laws and treaties. HelixRF reserves all rights not
+expressly granted to you. "HelixRF" and the HelixRF logo are trademarks of
+Fazlay Rabby. This Agreement does not grant you any right to use them.
+
+Icom, Yaesu, Kenwood, and other radio manufacturer names and marks are the
+property of their respective owners. HelixRF and the Software are not
+manufactured, authorized, endorsed, sponsored by, or affiliated with any of
+those companies. References to such products are for compatibility and
+identification purposes only.
+
+
+6. OPERATOR RESPONSIBILITY (RADIO USE)
+--------------------------------------
+The Software can read from and send commands to radio transmitting
+equipment, including commands that may cause the connected radio to
+transmit. You are solely responsible for operating your equipment in
+accordance with your amateur-radio or other applicable license, and with all
+laws and regulations in your jurisdiction, including those governing
+frequency, power, emission type, and permitted operation. You are solely
+responsible for all transmissions made by equipment under your control. Do
+not enable transmit control unless you are licensed and authorized to
+transmit.
+
+
+7. NO WARRANTY
+--------------
+THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY
+KIND. TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, HELIXRF DISCLAIMS
+ALL WARRANTIES, WHETHER EXPRESS, IMPLIED, STATUTORY, OR OTHERWISE, INCLUDING
+ANY IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE,
+TITLE, AND NON-INFRINGEMENT, AND ANY WARRANTY THAT THE SOFTWARE WILL BE
+UNINTERRUPTED, ERROR-FREE, SECURE, OR THAT DEFECTS WILL BE CORRECTED. YOU USE
+THE SOFTWARE AT YOUR OWN RISK. FLASHING FIRMWARE CARRIES AN INHERENT RISK OF
+RENDERING A DEVICE INOPERABLE.
+
+
+8. LIMITATION OF LIABILITY
+--------------------------
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL HELIXRF
+BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR
+PUNITIVE DAMAGES, OR FOR ANY LOSS OF PROFITS, REVENUE, DATA, GOODWILL, OR USE,
+OR FOR DAMAGE TO EQUIPMENT (INCLUDING RADIOS, ANTENNAS, AND DISPLAYS) OR
+LOSS ARISING FROM UNINTENDED TRANSMISSION OR REGULATORY NON-COMPLIANCE,
+HOWEVER CAUSED AND UNDER ANY THEORY OF LIABILITY, ARISING OUT OF OR RELATED
+TO THE SOFTWARE OR THIS AGREEMENT, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH
+DAMAGES. TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, HELIXRF'S TOTAL
+AGGREGATE LIABILITY ARISING OUT OF OR RELATED TO THIS AGREEMENT SHALL NOT
+EXCEED THE GREATER OF THE AMOUNT YOU ACTUALLY PAID HELIXRF FOR THE SOFTWARE
+OR TEN US DOLLARS (USD 10.00).
+
+Some jurisdictions do not allow the exclusion or limitation of certain
+warranties or liabilities, so some of the above may not apply to you.
+
+
+9. TERMINATION
+--------------
+This Agreement is effective until terminated. It terminates automatically,
+without notice, if you breach any of its terms. Upon termination, you must
+stop using the Software and remove it from all devices. Sections 2, 5, 6, 7,
+8, 10, and 11 survive termination.
+
+
+10. GOVERNING LAW
+-----------------
+This Agreement is governed by the laws of the People's Republic of
+Bangladesh, without regard to its conflict-of-laws rules. The courts located
+in Dhaka, Bangladesh shall have exclusive jurisdiction, except that HelixRF
+may seek injunctive relief in any competent court. If any provision of this
+Agreement is held unenforceable, the remaining provisions remain in full
+force and effect.
+
+
+11. ENTIRE AGREEMENT
+--------------------
+This Agreement, together with the third-party license notices referenced in
+Section 3, is the entire agreement between you and HelixRF regarding the
+Software and supersedes all prior understandings. HelixRF may update this
+Agreement for future versions of the Software; the version distributed with a
+given release governs that release.
+
+
+Contact: Fazlay Rabby (S21RC), HelixRF
