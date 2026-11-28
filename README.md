@@ -79,7 +79,7 @@ Premium features are unlocked with an activation code tied to your device:
 
 ## License
 
-The HelixRF HUD firmware is proprietary freeware. See [LICENSE.txt](LICENSE.txt) (End User
+The HelixRF HUD firmware is proprietary freeware. See [LICENSE.txt](LICENSE) (End User
 License Agreement) — downloading or using the firmware means you accept it. The firmware
 includes open-source components under their own licenses; see
 [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
