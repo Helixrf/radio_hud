@@ -84,6 +84,9 @@ certutil -hashfile helixrf-hud-v<version>-<display>-<chip>.bin SHA256
 - DX cluster: live spots with call / mode / band filters, tap a spot to tune; uses your own
   cluster server or a public one automatically
 - Grayline map: day / night shading, DXCC prefixes and the latest cluster spots as lines
+- Propagation map (experimental): MUF world map with solar flux, A and K index. One map after each
+  power-on; a new map every hour with an activation code or during the trial. It needs the HelixRF
+  server and outside data sources, is provided as is, and may change or stop working
 - Settings and device info
 - **Demo radio:** shows every screen with simulated signals, no radio needed. A new HUD starts with it;
   choose your radio at **Settings → Radio**, or go back to *Demo* at any time

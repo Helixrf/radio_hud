@@ -4,6 +4,15 @@ HelixRF HUD - third-party software notices
 This product contains software from the following projects, used under their
 licences. HelixRF HUD's own code: Copyright (c) Fazlay Rabby S21RC, HelixRF. All rights reserved.
 
+Propagation map (experimental)
+------------------------------------------------------------
+The map is calculated on the HelixRF server and downloaded by the HUD. It depends on
+that server and on the outside data sources below, so it may be wrong or late, change,
+or stop working at any time. It is provided as is, without any warranty.
+  Map calculation: VOACAP (NTIA/ITS, public domain), run with voacapl
+  Sunspot number, solar flux, A and K index: NOAA Space Weather Prediction Center
+  NTIA and NOAA do not endorse this product.
+
 Components and licences
 ------------------------------------------------------------
 ESP-IDF (Espressif Systems) .................... Apache License 2.0
