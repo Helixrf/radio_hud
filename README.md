@@ -1,15 +1,21 @@
 # HelixRF HUD
 
-A remote heads-up display for Icom HF radios, running on the Guition **JC8012P4A1C**
-10.1" touch display board (ESP32-P4, 1280×800). It shows your radio's frequency,
-mode, meters and a live spectrum/waterfall scope, lets you tune and switch bands and
-modes by touch, decodes digital modes, and mirrors everything to a web browser on your
-network.
+A remote heads-up display for Icom HF radios, running on ready-made ESP32-P4 touch
+displays. It shows your radio's frequency, mode, meters and a live spectrum/waterfall
+scope, lets you tune and switch bands and modes by touch, decodes digital modes, and
+mirrors everything to a web browser on your network.
 
 *Designed by Fazlay Rabby (S21RC).*
 
 > This repository distributes the **compiled firmware** for the HelixRF HUD. Download the
-> latest image from the [**Releases**](../../releases/latest) page.
+> latest file for your display from the [**Releases**](../../releases/latest) page.
+>
+> 📖 **User manual with step-by-step instructions:**
+> [docs.helixrf.com/helixrf-usb-display-hud](https://docs.helixrf.com/helixrf-usb-display-hud/latest/)
+> · [Getting started](https://docs.helixrf.com/helixrf-usb-display-hud/latest/getting-started/)
+> · [Setup](https://docs.helixrf.com/helixrf-usb-display-hud/latest/setup/)
+> · [Using the app](https://docs.helixrf.com/helixrf-usb-display-hud/latest/using/)
+> · [Firmware](https://docs.helixrf.com/helixrf-usb-display-hud/latest/firmware/)
 
 ---
 
@@ -17,26 +23,57 @@ network.
 
 | | |
 |---|---|
-| **Display board** | Guition JC8012P4A1C — ESP32-P4, 32 MB PSRAM, 16 MB flash, 10.1" 1280×800 MIPI-DSI, capacitive touch, ESP32-C6 Wi-Fi |
+| **Display** | A compatible ESP32-P4 touch display, bought separately. The list is in the [product description](https://helixrf.com/product/helixrf-external-usb-radio-display-app/). |
 | **Radio** | Icom **IC-7300** (connected over USB: CI-V for control, USB audio for RX). Other Icom CI-V models are selectable; Yaesu/Kenwood CAT support is in development. |
 
 ## Install
 
-The firmware updates over Wi-Fi — no cables or flashing tools needed.
+There is one file for each display model and chip revision:
 
-1. Power the HUD and connect it to your Wi-Fi: **Settings → Wi-Fi** on the display.
+`helixrf-hud-v<version>-<display>-<chip>.bin`
+
+| Part of the name | Choose |
+|---|---|
+| `<display>` | The model number of your display, as in the [product description](https://helixrf.com/product/helixrf-external-usb-radio-display-app/). |
+| `<chip>` | `chipv1` for ESP32-P4 silicon revision v1.x, `chipv3` for revision v3.1 or later. |
+
+To see the chip revision, connect the display over USB, open the
+[HelixRF web flasher](https://helixrf.com/tools/esp-flasher/) in Chrome or Edge and click
+**Connect**. A file for the other revision will not start. More:
+[Which file?](https://docs.helixrf.com/helixrf-usb-display-hud/latest/getting-started/#which-file)
+
+The same file is used for the first install over USB and for every update over Wi-Fi.
+
+### First install (USB)
+
+Write the file at address **0x0** with the
+[HelixRF web flasher](https://helixrf.com/tools/esp-flasher/) (Chrome or Edge) or with
+Espressif's esptool:
+
+```
+esptool.py --chip esp32p4 write_flash 0x0 helixrf-hud-v<version>-<display>-<chip>.bin
+```
+
+Step by step, with pictures:
+[Getting started](https://docs.helixrf.com/helixrf-usb-display-hud/latest/getting-started/).
+
+### Update (Wi-Fi)
+
+1. Connect the HUD to your Wi-Fi: **Settings → WiFi** on the display.
 2. On a device on the same network, open **http://helixrf-hud.local/update**
-3. Upload the `helixrf-hud-v<version>-JC8012P4A1C.bin` from the latest release and wait
-   for it to finish.
+3. Upload the `helixrf-hud-v<version>-<display>-<chip>.bin` for your display from the
+   latest release and wait for it to finish. The HUD refuses a file made for another display
+   (versions before 0.8.5 do not check this).
 
-The board keeps the previous firmware in a second slot and rolls back automatically if a
-new image fails to start, so an interrupted update will not brick it.
+Settings and licence are kept. The HUD keeps the previous firmware in a second slot and
+rolls back automatically if a new image fails to start, so an interrupted update will not
+brick it.
 
 **Verify your download (optional):**
 ```
-certutil -hashfile helixrf-hud-v<version>-JC8012P4A1C.bin SHA256
+certutil -hashfile helixrf-hud-v<version>-<display>-<chip>.bin SHA256
 ```
-and compare against `SHA256SUMS.txt` in the release.
+(macOS / Linux: `shasum -a 256 <file>`) and compare against `SHA256SUMS.txt` in the release.
 
 ## Features
 
@@ -44,7 +81,12 @@ and compare against `SHA256SUMS.txt` in the release.
 - HUD display: frequency, mode, filter, split/tune state, S / Po / SWR / ALC and voltage/current meters
 - Live spectrum + waterfall scope with tap-to-tune
 - Band, mode and function (PRE/ATT/AGC/NB/NR, SPLIT, TUNE, A/B) control by touch
+- DX cluster: live spots with call / mode / band filters, tap a spot to tune; uses your own
+  cluster server or a public one automatically
+- Grayline map: day / night shading, DXCC prefixes and the latest cluster spots as lines
 - Settings and device info
+- **Demo radio:** shows every screen with simulated signals, no radio needed. A new HUD starts with it;
+  choose your radio at **Settings → Radio**, or go back to *Demo* at any time
 
 **Premium (activation code)**
 - Decoders: CW, FT8, FT4, RTTY
@@ -52,7 +94,8 @@ and compare against `SHA256SUMS.txt` in the release.
 - Network radio server (connect wfview as if the radio were on the LAN)
 
 Unlicensed devices get a short preview of the premium features after each power-on. A
-14-day free trial is available on the device (**Settings → Station**) and on the web.
+14-day free trial is available on the device (**Settings → Licence**) and on the web
+(**Licence** page).
 
 ## Web interface
 
@@ -73,9 +116,12 @@ The network radio server (wfview) keeps its own separate username and password.
 
 Premium features are unlocked with an activation code tied to your device:
 
-1. On the HUD, find your **Device ID** at Settings → Station (or `/info` on the web).
+1. On the HUD, find your **Device ID** at **Settings → Licence** (or on the web
+   **Licence** page).
 2. Send the Device ID to HelixRF to receive your activation code.
-3. Enter the code on the device or at `/info`.
+3. Enter the code on the device (**Settings → Licence**) or on the web **Licence** page.
+
+Details: [Activate your licence](https://docs.helixrf.com/helixrf-usb-display-hud/latest/getting-started/#4-activate-your-licence).
 
 ## License
 
