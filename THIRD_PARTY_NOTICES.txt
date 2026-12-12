@@ -10,9 +10,9 @@ ESP-IDF (Espressif Systems) .................... Apache License 2.0
   incl. components/usb (modified: hub interrupt-endpoint error recovery,
   marked 'ICOM-HUD patch' in ext_hub.c; GSL3680 touch driver modified)
 Espressif components: esp_lvgl_port, esp_lcd_touch, esp_lcd_*, esp_hosted,
-  esp_wifi_remote, eppp_link, usb_host_msc, usb_host_uac, esp_codec_dev,
+  esp_wifi_remote, eppp_link, usb_host_msc, usb_host_uac,
   mdns, cmake_utilities, esp32_p4_function_ev_board BSP (modified),
-  esp_lcd_jd9365 ................................ Apache License 2.0
+  esp_lcd_jd9365, esp_lcd_jd9165, esp_lcd_touch_gt911  Apache License 2.0
 LVGL (LVGL Kft) ................................. MIT License
 ft8_lib (Karlis Goba) ........................... MIT License
 KISS FFT (Mark Borgerding), part of ft8_lib ..... BSD 3-Clause License
@@ -28,7 +28,8 @@ Font Awesome 5 Free symbols (Fonticons, Inc.) ... SIL OFL 1.1 (fonts)
   Mbed TLS (Arm Limited and contributors) ....... Apache License 2.0
   newlib C library (Red Hat and others) ......... BSD-style licences; full
     texts in THIRD_PARTY_NOTICES.txt, supplied with every firmware release
-GSL3680 touch controller firmware data (Silead), supplied with the display module.
+GSL3680 touch controller firmware data (Silead), supplied with the display module
+  (JC8012P4A1C only).
 
 
 ============================================================
