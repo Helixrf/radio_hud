@@ -21,7 +21,8 @@ ESP-IDF (Espressif Systems) .................... Apache License 2.0
 Espressif components: esp_lvgl_port, esp_lcd_touch, esp_lcd_*, esp_hosted,
   esp_wifi_remote, eppp_link, usb_host_msc, usb_host_uac,
   mdns, cmake_utilities, esp32_p4_function_ev_board BSP (modified),
-  esp_lcd_jd9365, esp_lcd_jd9165, esp_lcd_touch_gt911  Apache License 2.0
+  esp_lcd_jd9365, esp_lcd_jd9165, esp_lcd_ek79007,
+  esp_lcd_touch_gt911 ........................... Apache License 2.0
 LVGL (LVGL Kft) ................................. MIT License
 ft8_lib (Karlis Goba) ........................... MIT License
 KISS FFT (Mark Borgerding), part of ft8_lib ..... BSD 3-Clause License

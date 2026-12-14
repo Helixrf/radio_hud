@@ -126,6 +126,13 @@ Premium features are unlocked with an activation code tied to your device:
 
 Details: [Activate your licence](https://docs.helixrf.com/helixrf-usb-display-hud/latest/getting-started/#4-activate-your-licence).
 
+## Thanks
+
+These radio amateurs helped by sending data from their radio with the HelixRF Radio Check:
+
+- EA1HY
+- S21RC
+
 ## License
 
 The HelixRF HUD firmware is proprietary freeware. See [LICENSE.txt](LICENSE) (End User
