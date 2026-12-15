@@ -17,6 +17,11 @@ mirrors everything to a web browser on your network.
 > · [Using the app](https://docs.helixrf.com/helixrf-usb-display-hud/latest/using/)
 > · [Firmware](https://docs.helixrf.com/helixrf-usb-display-hud/latest/firmware/)
 
+> [!TIP]
+> **Looking for the Raspberry Pi option?** The HelixRF HUD also runs on your own Raspberry Pi
+> with any HDMI monitor or TV: see [Helixrf/radio_hud_pi](https://github.com/Helixrf/radio_hud_pi)
+> and its [manual](https://docs.helixrf.com/helixrf-hud-raspberry-pi/latest/).
+
 ---
 
 ## Hardware
