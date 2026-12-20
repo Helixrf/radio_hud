@@ -22,6 +22,11 @@ mirrors everything to a web browser on your network.
 > with any HDMI monitor or TV: see [Helixrf/radio_hud_pi](https://github.com/Helixrf/radio_hud_pi)
 > and its [manual](https://docs.helixrf.com/helixrf-hud-raspberry-pi/latest/).
 
+> [!TIP]
+> **WSJT-X on your Windows PC?** The free [HelixRF Link](https://github.com/Helixrf/helixrf-link)
+> program connects WSJT-X to the HUD over your network: audio, frequency and PTT.
+> [How to use it](https://docs.helixrf.com/helixrf-usb-display-hud/latest/helixrf-link/)
+
 ---
 
 ## Hardware
@@ -99,7 +104,8 @@ certutil -hashfile helixrf-hud-v<version>-<display>-<chip>.bin SHA256
 **Premium (activation code)**
 - Decoders: CW, FT8, FT4, RTTY
 - Web live display (HUD mirror in the browser)
-- Network radio server (connect wfview as if the radio were on the LAN)
+- Network radio server: use WSJT-X on your PC with [HelixRF Link](https://github.com/Helixrf/helixrf-link),
+  or connect wfview as if the radio were on the LAN
 
 Unlicensed devices get a short preview of the premium features after each power-on. A
 14-day free trial is available on the device (**Settings → Licence**) and on the web
