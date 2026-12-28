@@ -1,7 +1,7 @@
 # HelixRF HUD
 
-A remote heads-up display for Icom HF radios, running on ready-made ESP32-P4 touch
-displays. It shows your radio's frequency, mode, meters and a live spectrum/waterfall
+A remote heads-up display for Icom HF radios, running on ready-made ESP32-P4 and ESP32-S31
+touch displays. It shows your radio's frequency, mode, meters and a live spectrum/waterfall
 scope, lets you tune and switch bands and modes by touch, decodes digital modes, and
 mirrors everything to a web browser on your network.
 
@@ -33,7 +33,7 @@ mirrors everything to a web browser on your network.
 
 | | |
 |---|---|
-| **Display** | A compatible ESP32-P4 touch display, bought separately. The list is in the [product description](https://helixrf.com/product/helixrf-external-usb-radio-display-app/). |
+| **Display** | A compatible ESP32-P4 or ESP32-S31 touch display, bought separately. The list is in the [product description](https://helixrf.com/product/helixrf-external-usb-radio-display-app/). |
 | **Radio** | Icom **IC-7300** (connected over USB: CI-V for control, USB audio for RX). Other Icom CI-V models are selectable; Yaesu/Kenwood CAT support is in development. |
 
 ## Install
@@ -45,7 +45,7 @@ There is one file for each display model and chip revision:
 | Part of the name | Choose |
 |---|---|
 | `<display>` | The model number of your display, as in the [product description](https://helixrf.com/product/helixrf-external-usb-radio-display-app/). |
-| `<chip>` | `chipv1` for ESP32-P4 silicon revision v1.x, `chipv3` for revision v3.1 or later. |
+| `<chip>` | `chipv1` for ESP32-P4 silicon revision v1.x, `chipv3` for revision v3.1 or later. `s31` for the Guition JC1060F570C_I_W_Y (ESP32-S31 chip), the only file for that display. |
 
 To see the chip revision, connect the display over USB, open the
 [HelixRF web flasher](https://helixrf.com/tools/esp-flasher/) in Chrome or Edge and click
@@ -63,6 +63,9 @@ Espressif's esptool:
 ```
 esptool.py --chip esp32p4 write_flash 0x0 helixrf-hud-v<version>-<display>-<chip>.bin
 ```
+
+ESP32-S31 display (JC1060F570C_I_W_Y): the web flasher supports it; with esptool use 5.7 or later,
+`esptool --chip esp32s31 write-flash 0x0 helixrf-hud-v<version>-JC1060F570C_I_W_Y-s31.bin`
 
 Step by step, with pictures:
 [Getting started](https://docs.helixrf.com/helixrf-usb-display-hud/latest/getting-started/).
